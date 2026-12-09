@@ -43,8 +43,7 @@ export default function RegisterPage() {
                         <input
                             type="text"
                             required
-                            className="mt-1 w-full rounded border px-3 py-2 text-gray-900 focus:outline-blue
-500"
+                            className="mt-1 w-full rounded border px-3 py-2 text-gray-900 focus:outline-blue-500"
                             value={form.name}
                             onChange={(e) => setForm({ ...form, name: e.target.value })}
                         />
@@ -54,8 +53,7 @@ export default function RegisterPage() {
                         <input
                             type="email"
                             required
-                            className="mt-1 w-full rounded border px-3 py-2 text-gray-900 focus:outline-blue
-500"
+                            className="mt-1 w-full rounded border px-3 py-2 text-gray-900 focus:outline-blue-500"
                             value={form.email}
                             onChange={(e) => setForm({ ...form, email: e.target.value })}
                         />
@@ -65,8 +63,7 @@ export default function RegisterPage() {
                         <input
                             type="password"
                             required
-                            className="mt-1 w-full rounded border px-3 py-2 text-gray-900 focus:outline-blue
-500"
+                            className="mt-1 w-full rounded border px-3 py-2 text-gray-900 focus:outline-blue-500"
                             value={form.password}
                             onChange={(e) => setForm({ ...form, password: e.target.value })}
                         />
